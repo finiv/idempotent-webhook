@@ -1,0 +1,26 @@
+{
+    "name": "sviatoslav-finiv/idempotent-webhook",
+    "description": "Make webhook handlers safe to run N times: idempotency + signature verification. Framework-agnostic core with a Laravel middleware adapter.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        { "name": "Sviatoslav Finiv" }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": { "IdempotentWebhook\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "IdempotentWebhook\\Tests\\": "tests/" }
+    },
+    "suggest": {
+        "laravel/framework": "Use the bundled middleware IdempotentWebhook\\Laravel\\EnsureIdempotentWebhook"
+    },
+    "minimum-stability": "stable"
+}
